@@ -1,6 +1,6 @@
 Welcome to the coderun-request-client wiki!
 
-`func (c *Client) do(method, path string, data interface{}, forceJSON bool) ([]byte, int, error){}
+`func (c *Client) do(method, path string, data interface{}, forceJSON bool) ([]byte, int, error){}`
 
 Parameter:
 
@@ -18,4 +18,4 @@ Return:
 
      返回状态
 
-     error`
+     error
